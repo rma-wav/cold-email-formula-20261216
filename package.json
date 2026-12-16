@@ -1,0 +1,1 @@
+{"description":"Reusable cold email formula for the make.fun bounty u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde.","engines":{"node":">=22"},"license":"MIT","name":"cold-email-formula-20261216","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
